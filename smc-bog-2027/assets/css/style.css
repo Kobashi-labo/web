@@ -144,3 +144,17 @@ nav.toc .wrap{align-items:center;justify-content:flex-start}
  .card{padding:1rem}
  nav.toc .wrap{justify-content:flex-start;max-width:100%;overflow-x:auto}
 }
+
+/* Header v3: normal document flow, independent profile and metrics rows. */
+header.hero>.wrap{display:block;position:relative;max-width:var(--max);width:100%;margin-inline:auto}
+header.hero .hero-profile{display:flex;align-items:center;gap:clamp(24px,5vw,56px)}
+header.hero .hero-profile>.hero-copy{flex:1 1 0;min-width:0}
+header.hero .hero-profile>img.portrait{flex:0 0 auto;width:clamp(140px,19vw,208px);height:auto;max-height:none;max-width:100%;align-self:center}
+header.hero>.wrap>.hero-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;position:static;margin:1.75rem 0 0;transform:none}
+header.hero>.wrap>.hero-metrics-note{position:static;margin:.65rem 0 0;transform:none}
+@media(max-width:640px){
+ header.hero .hero-profile{flex-direction:column;align-items:flex-start;gap:1.25rem}
+ header.hero .hero-profile>.hero-copy{flex:0 0 auto;width:100%}
+ header.hero .hero-profile>img.portrait{width:132px;align-self:flex-start}
+ header.hero>.wrap>.hero-highlights{gap:.45rem;margin-top:1.25rem}
+}
