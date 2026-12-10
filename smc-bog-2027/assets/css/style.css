@@ -57,3 +57,55 @@ footer a{color:#a8dcf7}
 .service-cards .card{display:flex;flex-direction:column}
 .service-cards .service-label{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--muted);margin:0 0 .5rem}
 .service-cards .card a{margin-top:auto;padding-top:.7rem;font-size:.9rem;font-weight:600}
+
+/* Vision roadmap and reorganized candidate profile */
+.hero .hero-highlights{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:0}
+.hero-highlights div{padding:.7rem 1rem;border:1px solid #ffffff40;border-radius:10px;background:#ffffff0a}
+.hero-highlights strong{display:block;font-size:1.7rem;line-height:1.3;color:#fff}
+.hero-highlights span{font-size:.85rem;color:#dceaf3}
+.hero .hero-metrics-note{grid-column:1/-1;grid-row:3;color:#dceaf3;margin:0;font-size:.83rem}
+.hero .hero-subtitle{color:#b9e2f3;font-weight:500;margin:.65rem 0 0}
+.vision-subtitle{font-size:clamp(1.25rem,2.4vw,1.65rem);color:var(--accent);margin-top:0}
+.vision-roadmap{margin:1.5rem 0;border:1px solid var(--line);border-radius:16px;padding:clamp(12px,2.6vw,24px);background:#fff}
+.vision-roadmap figcaption{font-weight:700;font-size:1.15rem;margin-bottom:1rem}
+.roadmap-grid{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1.2fr);gap:.45rem;align-items:stretch}
+.roadmap-stage{border-radius:12px;padding:1rem;border:1px solid #ccd7e0;min-width:0;display:flex;flex-direction:column;gap:.65rem}
+.roadmap-foundation{background:#f0f4f8}
+.roadmap-now{background:#e8f4fc;border:2px solid #2376ae}
+.roadmap-next{background:#103f60;border-color:#103f60;color:#fff}
+.stage-label{font-size:.73rem;text-transform:uppercase;font-weight:750;letter-spacing:.055em;line-height:1.4;color:#536779}
+.roadmap-now .stage-label{color:#075985}
+.roadmap-next .stage-label{color:#aee8d9}
+.roadmap-stage h3{margin:0;font-size:1.17rem;line-height:1.3}
+.roadmap-item{border-top:1px solid #8297a94d;padding-top:.55rem}
+.roadmap-item strong,.roadmap-item span{display:block;font-size:.9rem;line-height:1.5}
+.roadmap-item span{color:#40586a;font-size:.83rem}
+.roadmap-stage svg{width:100%;height:auto;display:block}
+.stage-footer{margin-top:auto;font-size:.83rem;line-height:1.5;font-weight:600}
+.roadmap-arrow{display:grid;place-items:center;color:#647d90;font-size:1.45rem;font-weight:700}
+.roadmap-arrow-next{color:#087d73}
+.roadmap-outcome{margin:1rem 0 .6rem;border-left:3px solid #087d73;padding:.65rem .8rem;background:#eef7f5;font-size:.94rem}
+.vision-roadmap .note{margin:0}
+.priority-cards .card{display:flex;flex-direction:column}
+.priority-cards h4{margin:.6rem 0 0;font-size:.92rem;color:var(--accent)}
+.priority-cards .experience{margin-top:auto;border-top:1px solid var(--line);padding-top:.75rem;font-size:.86rem;color:var(--muted)}
+.service-label{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--muted);margin:0 0 .5rem}
+.leadership-timeline{list-style:none;padding:0;margin:1.2rem 0;display:grid;gap:.7rem}
+.leadership-timeline li{display:grid;grid-template-columns:minmax(110px,145px) minmax(0,1fr);gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--line);margin:0}
+.leadership-timeline time,.leadership-timeline .period{font-weight:700;color:var(--accent);font-size:.92rem}
+.statement-details{margin-top:1rem}
+.statement-details summary{cursor:pointer;color:var(--accent);font-weight:700;border:1px solid var(--line);padding:.8rem 1rem;border-radius:8px;background:#fff}
+.statement-details[open] summary{margin-bottom:1rem}
+@media(max-width:780px){
+  .roadmap-grid{grid-template-columns:minmax(0,1fr)}
+  .roadmap-arrow{transform:rotate(90deg);height:28px}
+  .roadmap-stage svg{max-width:250px;margin-inline:auto}
+}
+@media(max-width:640px){
+  .hero .hero-highlights{grid-column:1;grid-row:3;gap:.35rem}
+  .hero-highlights div{padding:.5rem}
+  .hero-highlights strong{font-size:1.35rem}
+  .hero-highlights span{font-size:.72rem}
+  .hero .hero-metrics-note{grid-column:1;grid-row:4}
+  .leadership-timeline li{grid-template-columns:1fr;gap:.15rem}
+}
