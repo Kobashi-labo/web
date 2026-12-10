@@ -167,3 +167,13 @@ html[lang="ja"] body,html[lang="zh-Hans"] body{font-family:-apple-system,BlinkMa
 html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{font-size:clamp(1.8rem,4vw,3rem)}
 .official-translation{margin-top:1rem}
 @media(max-width:640px){.language-bar{justify-content:flex-start}}
+
+/* Standalone language switcher above the hero, shared by all translations. */
+.language-switch{background:#fff;border-bottom:1px solid #dce5ed;position:relative;z-index:20}
+.language-switch .wrap{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding-block:10px;flex-wrap:wrap}
+.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:5px 16px;border:1px solid #075985;border-radius:6px;background:#fff;color:#075985;text-decoration:none;font-size:14px;font-weight:650;line-height:1.4}
+.language-switch a[aria-current="page"]{background:#075985;color:#fff}
+.language-switch a:hover{background:#e7f1f8;color:#075985}
+.language-switch a[aria-current="page"]:hover{background:#06466a;color:#fff}
+.language-switch .language-label{font-size:13px;color:#526577;margin-right:6px}
+@media(max-width:640px){.language-switch .wrap{justify-content:center;gap:6px}.language-switch a{padding-inline:12px}.language-switch .language-label{display:none}}
